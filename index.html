@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#111820">
+<meta name="apple-mobile-web-app-title" content="Piano Arezzo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<title>Piano Arezzo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Piano Arezzo</h1>
+  <div class="sub" id="subtitle">sistemarsi, casa, schiena, soldi, uffici</div>
+  <div class="bar">
+    <div class="prog"><i id="progbar"></i></div>
+    <span class="count" id="count">0/0</span>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <button id="btnAddCat">+ Argomento</button>
+  <button id="btnExport">Esporta</button>
+  <button id="btnImport">Importa</button>
+  <button class="primary" id="btnReset">Reset</button>
+</footer>
+
+<dialog id="dlg">
+  <h2 id="dlgTitle">Esporta</h2>
+  <textarea id="dlgText" spellcheck="false"></textarea>
+  <div class="drow">
+    <button id="dlgCancel">Chiudi</button>
+    <button id="dlgAction" class="p">Copia</button>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
