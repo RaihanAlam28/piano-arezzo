@@ -1,4 +1,4 @@
-const CACHE = "piano-arezzo-v1";
+const CACHE = "piano-arezzo-v2";
 const FILES = ["./", "./index.html", "./style.css", "./data.js", "./app.js", "./manifest.webmanifest", "./icon-180.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {

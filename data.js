@@ -122,7 +122,26 @@
         s("Posti e servizi utili", [
           "Biblioteca via dei Pileati 8: 8:30-19:30, sab 8:30-13:30",
           "Medico Savianu Piazza Saione 3: 0575 1713428",
-          "Mensa Caritas San Domenico: pranzo 11:45-12:45, cena 18:45"
+          "Mensa Caritas San Domenico: pranzo 11:45-12:45, cena 18:00-18:45"
+        ]),
+        s("Documenti per l'assistente sociale", [
+          "Verbale sfratto, ordinanza, precetto e relata (UNEP)",
+          "ISEE 2026 originale e copia",
+          "Referto RM e RX, più il foglio di spiegazione semplice",
+          "CU NASpI ed estratto conto INPS",
+          "CV e patentino carrello elevatore",
+          "Documenti identità, tessera sanitaria, codice fiscale",
+          "Lista allergie (acari) e referti",
+          "Dichiarazione scritta: ospitalità temporanea, sfratto, serve alloggio, limiti di lavoro 4h e max 5 kg"
+        ])
+      ]),
+      cat("6. Priorità immediata", "var(--c1)", [
+        s("Oggi e domani", [
+          "Chiama Servizi sociali 0575 377281 per un appuntamento urgente",
+          "ADI: solo se salta il Reddito Regionale, i due sono incompatibili",
+          "Domani: prenota il corriere per il pacco e la fotocamera",
+          "Prepara i documenti per i servizi sociali e per la visita INPS",
+          "Prime 5 candidature part time inviate"
         ])
       ])
     ];
